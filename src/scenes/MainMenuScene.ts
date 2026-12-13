@@ -240,12 +240,12 @@ export class MainMenuScene extends Phaser.Scene {
     const shimmer = this.add.rectangle(-74, 0, 2, 32, 0xf2cf89, 0).setAngle(18);
 
     const label = this.add
-      .text(0, 0, '开始', {
+      .text(0, 0, '开始  ·  Start', {
         fontFamily: SERIF_FONT,
-        fontSize: '22px',
+        fontSize: '20px',
         color: styleBoardButtonTextColor('default'),
         align: 'center',
-        letterSpacing: 8,
+        letterSpacing: 1,
       })
       .setOrigin(0.5);
 
